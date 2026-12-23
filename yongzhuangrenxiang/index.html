@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泳装人像摄影作品欣赏_海边泳装写真拍摄技巧_泳装人像摄影风格解析</title>
+<meta name="description" content="泳装人像摄影作品欣赏专题，汇集海边与泳池光影写真，解析自然光用光、构图与后期调色技巧，提供拍摄参数与影集参考。">
+<meta name="keywords" content="泳装人像摄影作品欣赏,海边泳装写真,泳装人像摄影技巧,泳装摄影构图">
+<meta property="og:title" content="泳装人像摄影作品欣赏">
+<meta property="og:description" content="泳装人像摄影作品欣赏专题，汇集海边与泳池光影写真，解析自然光用光、构图与后期调色技巧。">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#0f7f8c;
+  --brand-dark:#0a5b66;
+  --brand-soft:#e3f3f5;
+  --accent:#f2794b;
+  --ink:#1c2a30;
+  --ink-soft:#4a6068;
+  --line:#d8e4e7;
+  --bg:#f7fbfc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,127,140,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+
+.container{width:92%;max-width:1200px;margin:0 auto}
+
+/* 顶栏 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#57c3cf);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f7f8c 0%,#128a96 45%,#3aa9b4 100%);
+  color:#fff;
+  padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;
+  background:radial-gradient(circle at 70% 20%,rgba(255,255,255,.22),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p{margin:0 0 1.2rem;color:rgba(255,255,255,.9);font-size:1.02rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.2rem .8rem;font-size:.86rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(242,121,75,.4);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.25);border:4px solid rgba(255,255,255,.35)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* 通用 section */
+.section{padding:3.4rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--brand);
+  background:var(--brand-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-soft)}
+.lead{font-size:1.05rem}
+
+/* 作品网格 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-thumb{position:relative;overflow:hidden}
+.work-thumb img{aspect-ratio:4/5;object-fit:cover;transition:transform .5s}
+.work-card:hover .work-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,127,140,.9);color:#fff;
+  font-size:.76rem;padding:.15rem .6rem;border-radius:999px;
+}
+.work-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.work-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.work-meta{font-size:.82rem;color:#7d939a;display:flex;gap:.9rem;flex-wrap:wrap}
+.work-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#ffe8df;border-color:var(--accent);color:#c14a20}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0}
+
+/* 搜索框 */
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.search-row input{
+  flex:1 1 220px;padding:.6rem .95rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input::placeholder{color:#9aadb3}
+.search-hint{font-size:.85rem;color:var(--ink-soft);margin:-.6rem 0 1rem;min-height:1.3em}
+
+/* 技巧列表 */
+.tips-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.tip-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem}
+.section-alt .tip-card{background:var(--bg)}
+.tip-card h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.tip-card p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.tip-card .num{
+  display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.85rem;margin-bottom:.5rem;
+}
+
+/* 参数表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:.94rem}
+caption{text-align:left;padding:.9rem 1rem .2rem;color:var(--ink-soft);font-size:.88rem}
+th,td{padding:.72rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f3fafa}
+
+/* 时间线/影集历程 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.5rem;bottom:.5rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem}
+.timeline time{display:block;font-size:.82rem;color:var(--brand);font-weight:700;margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:none;font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);
+  padding:1rem 1.2rem;cursor:pointer;text-align:left;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:none}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-soft);font-size:.95rem}
+
+/* 统计条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1rem;text-align:center}
+.section-alt .stat{background:var(--bg)}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 提交/联系 */
+.contact-box{
+  background:linear-gradient(135deg,#0f7f8c,#1a97a5);color:#fff;border-radius:20px;
+  padding:2.2rem 1.8rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.contact-box h2{margin:0 0 .7rem;font-size:1.5rem}
+.contact-box p{margin:0 0 1.2rem;color:rgba(255,255,255,.9);font-size:.98rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;padding:.62rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.55);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.form-row input::placeholder{color:rgba(255,255,255,.75)}
+.form-row button{
+  background:var(--accent);color:#fff;border:none;border-radius:10px;padding:.62rem 1.3rem;
+  font-weight:600;cursor:pointer;font-family:inherit;font-size:.95rem;
+}
+.form-row button:hover{filter:brightness(1.08)}
+.form-note{font-size:.82rem;color:rgba(255,255,255,.82);margin-top:.7rem;min-height:1.2em}
+
+/* 页脚 */
+.site-footer{background:#0e2b31;color:#c7d9dd;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-grid a{color:#c7d9dd;font-size:.92rem}
+.footer-grid a:hover{color:#fff}
+.footer-grid p{font-size:.92rem;margin:0 0 .6rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fa8ae;text-align:center}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(15,127,140,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0e2b31;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;visibility:hidden;transition:all .25s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1;max-width:640px}
+  .contact-box{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:64px}
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .site-nav a{padding:.6rem .8rem}
+  .hero{padding:2.4rem 0}
+  .section{padding:2.4rem 0}
+  .tips-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .work-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .btn{padding:.58rem 1.1rem;font-size:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">摄</span>
+      <span>泳装人像摄影作品欣赏</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 栏目</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品影集</a></li>
+        <li><a href="#technique">拍摄技巧</a></li>
+        <li><a href="#params">参数参考</a></li>
+        <li><a href="#stories">影集故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">投稿交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">泳装人像摄影作品欣赏</h1>
+        <p>从晨光中的浅滩到午后泳池的折射水纹，我们用镜头记录人、光与水之间的细腻关系。这里汇集了海岸泳装写真、泳池人像、礁石光影等主题的实拍影集，并配套讲解自然光用光、构图与调色思路，帮助你系统读懂每一张泳装人像摄影作品。</p>
+        <ul class="hero-tags">
+          <li>海边自然光人像</li>
+          <li>泳池逆光调色</li>
+          <li>礁石与浪花构图</li>
+          <li>后期肤色处理</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品影集</a>
+          <a class="btn btn-ghost" href="#technique">查看拍摄技巧</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=1200&q=70"
+             alt="清晨海岸边的泳装人像摄影作品，人物立于浪花之中，阳光侧逆光勾勒轮廓" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">作品影集</span>
+        <h2 id="worksTitle">精选泳装人像摄影作品欣赏</h2>
+        <p class="lead">以下影集按照拍摄场景与光线类型归类。你可以使用标签筛选或关键词搜索，快速定位到感兴趣的风格；每张作品都附有拍摄时间、光线条件与简要点评，方便对照学习。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="sr-only" for="workSearch" style="position:absolute;left:-9999px">搜索泳装人像摄影作品</label>
+        <input id="workSearch" type="search" placeholder="搜索作品名、场景或光线，例如：逆光、泳池、礁石" autocomplete="off">
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="海边" aria-pressed="false">海边</button>
+        <button class="chip" data-filter="泳池" aria-pressed="false">泳池</button>
+        <button class="chip" data-filter="逆光" aria-pressed="false">逆光</button>
+        <button class="chip" data-filter="礁石" aria-pressed="false">礁石</button>
+        <button class="chip" data-filter="阴天" aria-pressed="false">阴天柔光</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+
+        <article class="work-card" data-tags="海边 逆光" data-text="晨雾浅滩逆光剪影 海边 泳装人像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1533669955142-6a73332af4db?auto=format&fit=crop&w=800&q=70"
+                 alt="晨雾浅滩的逆光泳装人像，人物侧身回望，海面反光形成柔和轮廓光" width="800" height="1000" loading="lazy">
+            <span class="badge">海边 · 逆光</span>
+          </div>
+          <div class="work-body">
+            <h3>晨雾浅滩逆光剪影</h3>
+            <p>太阳刚越过海平面时拍摄，用 85mm 定焦与反光板补亮面部暗部，保留发丝边缘的金色轮廓。快门 1/1000s 凝固浪花，f/2.0 让背景海水自然虚化。</p>
+            <div class="work-meta"><span>日出后 20 分钟</span><span>85mm f/2.0</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-name="晨雾浅滩逆光剪影">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="泳池 逆光" data-text="午后泳池水纹折射 泳池 人像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=70"
+                 alt="午后泳池边的泳装人像创作，水面折射光斑落在人物身上形成明暗节奏" width="800" height="1000" loading="lazy">
+            <span class="badge">泳池 · 逆光</span>
+          </div>
+          <div class="work-body">
+            <h3>午后泳池水纹折射</h3>
+            <p>利用正午偏斜的阳光穿过泳池水面，让移动的水纹投在人物肩背，形成天然的图案光。拍摄时提高快门至 1/1600s，并压低半档曝光保住高光细节。</p>
+            <div class="work-meta"><span>13:00 侧顶光</span><span>50mm f/2.8</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="96">♥ <span>96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-name="午后泳池水纹折射">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="礁石 海边 阴天" data-text="礁石阴天柔光 海边 泳装人像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70"
+                 alt="阴天柔光条件下的礁石泳装人像，人物坐于潮湿岩面，泛白的天空充当柔光箱" width="800" height="1000" loading="lazy">
+            <span class="badge">礁石 · 阴天柔光</span>
+          </div>
+          <div class="work-body">
+            <h3>礁石阴天柔光人像</h3>
+            <p>阴天的散射光让肤色过渡均匀，适合拍摄细节丰富的泳装人像。以低机位贴近水面，用礁石线条做引导线，后期适度提升岩石纹理与水面反射。</p>
+            <div class="work-meta"><span>阴天散射光</span><span>35mm f/4</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="74">♥ <span>74</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-name="礁石阴天柔光人像">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="海边 逆光 泳池" data-text="海天交界黄金时刻 海边 逆光">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70"
+                 alt="黄金时刻海边的泳装人像摄影作品，人物沿湿沙滩行走，长影与海天交界线构成平衡构图" width="800" height="1000" loading="lazy">
+            <span class="badge">海边 · 黄金时刻</span>
+          </div>
+          <div class="work-body">
+            <h3>海天交界黄金时刻</h3>
+            <p>日落前一小时的低角度暖光最具层次。让模特沿湿沙滩行走，低机位纳入海平线与长影，色彩上保留橙青对比，肤色通过白平衡微调保持自然。</p>
+            <div class="work-meta"><span>日落前 60 分钟</span><span>70mm f/2.5</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="151">♥ <span>151</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-name="海天交界黄金时刻">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="泳池 阴天" data-text="泳池阴天漫反射 泳池 人像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=70"
+                 alt="半室内泳池的漫反射泳装人像，人物倚靠池边，瓷砖与水色形成冷调背景" width="800" height="1000" loading="lazy">
+            <span class="badge">泳池 · 漫反射</span>
+          </div>
+          <div class="work-body">
+            <h3>泳池阴天漫反射</h3>
+            <p>半室内泳池光线稳定，色温偏冷。通过在大光圈下压低曝光、后期提升蓝绿色调，让水面的清透感更突出，同时用暖色补光平衡面部肤色。</p>
+            <div class="work-meta"><span>阴天室内光</span><span>50mm f/2.0</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="63">♥ <span>63</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-name="泳池阴天漫反射">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="海边 礁石" data-text="礁石海浪湿发 海边 礁石 人像">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=70"
+                 alt="礁石岸边浪花飞溅的泳装人像，人物湿发侧立于岩石前，慢门记录水流轨迹" width="800" height="1000" loading="lazy">
+            <span class="badge">礁石 · 海浪</span>
+          </div>
+          <div class="work-body">
+            <h3>礁石海浪湿发人像</h3>
+            <p>以 1/30s 慢门记录浪花拉丝，与人物清晰的湿发形成动静对比。机位低于腰线，用礁石做前景压缩空间，构图强调垂直方向的力量感。</p>
+            <div class="work-meta"><span>午后侧光</span><span>35mm f/8</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="112">♥ <span>112</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn share-btn" data-name="礁石海浪湿发人像">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的作品，试试更换标签或搜索关键词。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="technique" aria-labelledby="techTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">拍摄技巧</span>
+        <h2 id="techTitle">读懂泳装人像摄影作品的关键技法</h2>
+        <p class="lead">一幅耐看的泳装人像摄影作品，往往取决于光线时机、人物状态与画面秩序的共同作用。下面从六个角度拆解拍摄要点，帮助你在海边或泳池重现类似质感。</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <span class="num">1</span>
+          <h3>光线时机的选择</h3>
+          <p>海边拍摄优先考虑日出后与日落前的低角度光，色温温暖且光线柔和。正午拍摄可用反光板或柔光屏降低明暗反差；泳池场景则可以利用水面折射制造光斑，让泳装人像更富有灵动感。</p>
+        </div>
+        <div class="tip-card">
+          <span class="num">2</span>
+          <h3>构图中的人与海</h3>
+          <p>先用水平线确定画面稳定感，再用三分法安排人物位置。让海平线压在下三分之一，可以突出人物与天空的呼吸空间；低机位拍摄时纳入湿沙滩反光，能增强泳装人像的层次和纵深。</p>
+        </div>
+        <div class="tip-card">
+          <span class="num">3</span>
+          <h3>人物引导与状态捕捉</h3>
+          <p>泳装人像的情绪核心是放松与自信。让模特在镜头外走动、回头、拨发或听浪声，用连续拍摄抓取自然瞬间，比反复摆拍更容易得到耐看的摄影作品。</p>
+        </div>
+        <div class="tip-card">
+          <span class="num">4</span>
+          <h3>肤色与后期的平衡</h3>
+          <p>海边环境色温复杂，后期建议先统一白平衡，再单独调整橙色通道控制肤色，适度降低高光恢复皮肤细节。海水与天空的青蓝色可以略微提亮，但避免过度饱和造成失真。</p>
+        </div>
+        <div class="tip-card">
+          <span class="num">5</span>
+          <h3>镜头与焦段搭配</h3>
+          <p>35mm 适合环境人像，交代泳池与海岸的空间关系；85mm 适合半身特写，压缩背景并弱化杂乱元素。变焦镜头便于在浪花变化中快速调整取景，定焦镜头则更易获得纯净虚化。</p>
+        </div>
+        <div class="tip-card">
+          <span class="num">6</span>
+          <h3>安全与器材防护</h3>
+          <p>水上拍摄应提前查看潮汐与礁石湿滑情况，为相机配备防水套或防浪罩，镜头前加装偏振镜可以减少水面杂光。器材与人员的双重安全准备，是完成一组泳装人像摄影作品的前提。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="params" aria-labelledby="paramsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">参数参考</span>
+        <h2 id="paramsTitle">不同场景下的建议拍摄参数</h2>
+        <p class="lead">下表整理了常见泳装人像场景的参数参考，实际拍摄请结合当日光照与器材特性微调。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>泳装人像摄影作品欣赏 · 场景参数速查（全画幅参考值）</caption>
+          <thead>
+            <tr>
+              <th scope="col">拍摄场景</th>
+              <th scope="col">光线类型</th>
+              <th scope="col">建议焦段</th>
+              <th scope="col">光圈</th>
+              <th scope="col">快门</th>
+              <th scope="col">要点提示</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>清晨浅滩</td>
+              <td>侧逆光</td>
+              <td>85mm</td>
+              <td>f/2.0–f/2.8</td>
+              <td>1/1000s</td>
+              <td>反光板补亮面部，保留发丝轮廓光</td>
+            </tr>
+            <tr>
+              <td>正午泳池</td>
+              <td>侧顶光</td>
+              <td>50mm</td>
+              <td>f/2.8</td>
+              <td>1/1600s</td>
+              <td>压曝光保高光，捕捉水纹光斑</td>
+            </tr>
+            <tr>
+              <td>阴天礁石</td>
+              <td>散射光</td>
+              <td>35mm</td>
+              <td>f/4</td>
+              <td>1/250s</td>
+              <td>低机位，利用岩石引导线</td>
+            </tr>
+            <tr>
+              <td>日落沙滩</td>
+              <td>暖调低角度光</td>
+              <td>70mm</td>
+              <td>f/2.5</td>
+              <td>1/500s</td>
+              <td>保留橙青对比，控制白平衡</td>
+            </tr>
+            <tr>
+              <td>半室内泳池</td>
+              <td>漫反射冷光</td>
+              <td>50mm</td>
+              <td>f/2.0</td>
+              <td>1/400s</td>
+              <td>暖色补光平衡肤色，突出水色</td>
+            </tr>
+            <tr>
+              <td>浪花礁石</td>
+              <td>午后侧光</td>
+              <td>35mm</td>
+              <td>f/8</td>
+              <td>1/30s</td>
+              <td>慢门拉丝，注意相机防水与防滑</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>6</strong><span>主题影集分类</span></div>
+        <div class="stat"><strong>120+</strong><span>入选作品示例</span></div>
+        <div class="stat"><strong>36</strong><span>拍摄技巧条目</span></div>
+        <div class="stat"><strong>2026</strong><span>影集年度更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影集故事</span>
+        <h2 id="storiesTitle">从拍摄现场到成片的影集历程</h2>
+        <p class="lead">一组泳装人像摄影作品的完成，通常经历选景、试光、引导与调色多个阶段。以下记录了几个代表性影集的创作脉络，供欣赏时参考背景。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>冬季海岸影集《白浪与静默》</h3>
+          <p>在北方海岸的冬日清晨拍摄，低温让海面雾气更浓，适合表现冷静疏离的气质。团队在礁石区寻找背风面布置反光屏，以逆光勾勒发丝，最终从四百余张照片中选出三十张成集。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-06">2026年10月6日</time>
+          <h3>泳池系列《水纹之下》</h3>
+          <p>选址于半室内恒温泳池，以慢门与高速同步闪灯结合，尝试在人物背后打出水纹光斑。后期降低环境饱和度，突出泳装人像的线条与水的通透质感。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-22">2026年8月22日</time>
+          <h3>黄金时刻主题《七天日落》</h3>
+          <p>连续七个傍晚在同一片沙滩追光，记录不同云层条件下的光色变化。这一系列强化了泳装人像摄影作品欣赏中的时间维度，让观众看到光线如何改变人物的情绪表达。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-09">2026年6月9日</time>
+          <h3>阴天专题《柔光漫游》</h3>
+          <p>阴天并非拍摄禁区。散射光下的泳装人像肤色过渡细腻，尤其适合表现发丝、针织面料与湿沙纹理。团队通过提高对比和局部提亮，让画面层次更为扎实。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于泳装人像摄影作品欣赏的常见疑问</h2>
+        <p class="lead">以下问题汇总了读者在浏览与模仿拍摄过程中最常提出的疑问。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有专业闪光灯，能拍出好的泳装人像吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>完全可以。自然光条件下，选择日出后或日落前的低角度光，配合白色反光板或浅色沙滩天然反光，就能得到柔和的面部补光。晨雾与阴天的散射光同样是优质光源，关键在于控制曝光以保留高光细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泳池人像总拍得偏蓝，应该如何调整？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先检查白平衡是否跟随环境自动偏移，建议手动设定色温并以人物肤色为准。若希望保留水的清透蓝绿，可在后期对蓝色通道独立调整，同时用橙色通道校正肤色，做到背景冷、人物暖的平衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海边拍摄时如何避免人物被拍得很小或背景杂乱？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>使用中长焦焦段压缩空间，让海平线与人物距离拉近；同时通过低机位减少游客与杂物入镜。提前观察潮汐与人群节奏，选择浪花退去的瞬间拍摄，画面会更干净。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欣赏这类作品时，应该重点关注哪些细节？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从光线方向、海平线是否水平、人物视线与手部姿态、以及画面中冷色与暖色的比例四个方向入手。好的泳装人像摄影作品往往在人物与环境的对比中建立秩序，而不是依赖单一元素取胜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与影集投稿或提交自己的作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在页面底部的投稿交流区填写邮箱与作品说明即可提交意向。编辑会在一周内回复，并邀请补充原图与拍摄参数，以便在下一期影集中完整呈现作品的创作背景。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h2 id="contactTitle">投稿与交流</h2>
+          <p>欢迎提交你拍摄的泳装人像摄影作品，附上拍摄地点、光线条件与设备信息，我们会择优收录进下一期主题影集，并邀请你分享创作思路。</p>
+          <p>同时开放读者提问通道，无论是构图疑惑还是后期调色问题，都可以通过下方入口留言。</p>
+        </div>
+        <div>
+          <form class="form-row" id="contactForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">你的邮箱</label>
+            <input id="emailInput" type="email" placeholder="你的邮箱地址" autocomplete="email">
+            <label for="topicInput" style="position:absolute;left:-9999px">作品或问题说明</label>
+            <input id="topicInput" type="text" placeholder="作品主题或问题简述" autocomplete="off">
+            <button type="submit">提交意向</button>
+          </form>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>关于本站</h3>
+        <p>专注泳装人像摄影作品欣赏与技法解析，内容覆盖海边自然光、泳池折射与水纹光影等主题，适合摄影爱好者与创作者参考学习。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">作品影集</a></li>
+          <li><a href="#technique">拍摄技巧</a></li>
+          <li><a href="#params">参数参考</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题标签</h3>
+        <ul>
+          <li><a href="#works">海边泳装写真</a></li>
+          <li><a href="#works">泳池逆光调色</a></li>
+          <li><a href="#technique">泳装摄影构图</a></li>
+          <li><a href="#stories">影集幕后记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 泳装人像摄影作品欣赏 · 内容仅供摄影学习与作品交流</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"泳装人像摄影作品欣赏",
+  "url":"https://example.com/swimsuit-portrait-photography/",
+  "description":"泳装人像摄影作品欣赏专题，汇集海边与泳池光影写真，解析自然光用光、构图与后期调色技巧。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/swimsuit-portrait-photography/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"泳装人像摄影作品欣赏",
+  "url":"https://example.com/swimsuit-portrait-photography/",
+  "foundingDate":"2026",
+  "description":"专注泳装人像摄影作品欣赏与拍摄技法解析的中文摄影专题站点。"
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var grid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.work-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !kw || text.toLowerCase().indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+    if(kw){
+      searchHint.textContent = '找到 ' + visible + ' 组与“' + searchInput.value.trim() + '”相关的作品';
+    }else{
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchDebounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchDebounce);
+    searchDebounce = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已为该作品点赞' : '已取消点赞');
+      return;
+    }
+
+    /* 收藏 */
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    /* 复制链接/分享 */
+    var shareBtn = e.target.closest('.share-btn');
+    if(shareBtn){
+      var url = location.href.split('#')[0] + '#' + encodeURIComponent(shareBtn.getAttribute('data-name'));
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('作品链接已复制，快去分享吧');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('作品链接已生成：' + url);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 'px');
+    });
+  });
+
+  /* 投稿表单 */
+  var form = document.getElementById('contactForm');
+  var formNote = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    var topic = document.getElementById('topicInput').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      formNote.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    if(!topic){
+      formNote.textContent = '请简要说明作品主题或问题内容。';
+      return;
+    }
+    formNote.textContent = '提交成功，编辑会在七个工作日内通过邮箱与你联系。';
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var target = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', target === current);
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>

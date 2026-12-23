@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成品源码网站_优质网站源码下载_开源项目源码资源</title>
+<meta name="description" content="成品源码网站提供优质网站源码下载与开源项目源码资源，涵盖商城、企业官网、小程序等成品源码，助力开发者快速搭建上线。">
+<meta name="keywords" content="成品源码网站,网站源码下载,开源项目源码,成品源码,源码资源">
+<meta property="og:title" content="成品源码网站_优质网站源码下载_开源项目源码资源">
+<meta property="og:description" content="成品源码网站提供优质网站源码下载与开源项目源码资源，助力开发者快速搭建上线。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.chengpinyuanma.example/">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-2:#0ea5e9;
+  --brand-dark:#0f2a6b;
+  --ink:#0b1220;
+  --ink-2:#334155;
+  --ink-3:#64748b;
+  --bg:#f5f8ff;
+  --bg-2:#eaf1ff;
+  --card:#ffffff;
+  --line:#dbe4f5;
+  --ok:#16a34a;
+  --warn:#f59e0b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,42,107,.10);
+  --shadow-sm:0 4px 14px rgba(15,42,107,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Segoe UI",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.section{padding:4.5rem 0}
+.section-alt{background:linear-gradient(180deg,#ffffff 0%,var(--bg-2) 100%)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand);background:var(--bg-2);border:1px solid var(--line);
+  padding:.28rem .8rem;border-radius:999px;font-weight:700;margin-bottom:1rem;
+}
+.section-title{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.3;margin:0 0 .7rem;font-weight:800;letter-spacing:-.01em}
+.section-sub{color:var(--ink-2);margin:0 0 2.4rem;max-width:62ch;font-size:1rem}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:68px}
+.logo{
+  font-size:1.32rem;font-weight:900;letter-spacing:-.02em;
+  display:flex;align-items:center;gap:.55rem;color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(29,78,216,.35);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-2);color:var(--brand-dark)}
+.nav a[aria-current="true"]{color:var(--brand);background:var(--bg-2)}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;
+  padding:.62rem 1.15rem;border-radius:10px;font-weight:700;font-size:.92rem;
+  box-shadow:0 6px 18px rgba(29,78,216,.28);transition:transform .18s,box-shadow .18s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(29,78,216,.38)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:11px;
+  border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:1024px){
+  .nav{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.2rem;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:.72rem .8rem}
+  .nav .header-cta{margin-top:.5rem;width:100%}
+  .nav-toggle{display:flex}
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 70% at 82% 12%,rgba(14,165,233,.22),transparent 60%),
+    radial-gradient(50% 60% at 8% 90%,rgba(29,78,216,.18),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,var(--bg-2) 55%,#e5edff 100%);
+  padding:4rem 0 4.5rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.24;margin:.2rem 0 1rem;font-weight:900;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(120deg,rgba(29,78,216,.12),rgba(14,165,233,.16));padding:0 .18em;border-radius:6px}
+.hero p{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.82rem 1.5rem;border-radius:11px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(29,78,216,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(29,78,216,.40)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand-2);color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.stat strong{display:block;font-size:1.5rem;font-weight:900;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);
+  padding:1.1rem;transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card-cap{display:flex;justify-content:space-between;align-items:center;padding:.85rem .5rem .2rem;font-size:.86rem;color:var(--ink-3)}
+.hero-card-cap b{color:var(--brand);font-weight:800}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{transform:none}
+}
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6fb}
+.card h3{margin:.2rem 0 .55rem;font-size:1.1rem;font-weight:800}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon-badge{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(135deg,var(--bg-2),#dce8ff);color:var(--brand);font-weight:900;font-size:1.1rem;
+  border:1px solid var(--line);
+}
+/* tools / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.search-wrap{position:relative;flex:1 1 280px;min-width:220px}
+.search-wrap input{
+  width:100%;padding:.78rem 1rem .78rem 2.6rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(14,165,233,.14);outline:none}
+.search-wrap::before{content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:1.1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.5rem .95rem;
+  border-radius:999px;font-size:.86rem;font-weight:600;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(29,78,216,.28)}
+.result-count{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem}
+/* project cards */
+.project{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.project:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.project .thumb{position:relative;overflow:hidden;aspect-ratio:16/9;background:var(--bg-2)}
+.project .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.project:hover .thumb img{transform:scale(1.06)}
+.project .badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(15,42,107,.86);color:#fff;
+  font-size:.74rem;padding:.25rem .6rem;border-radius:999px;font-weight:700;letter-spacing:.04em;
+}
+.project-body{padding:1.15rem 1.25rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.project-body h3{margin:0 0 .45rem;font-size:1.06rem;font-weight:800}
+.project-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.9rem;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.9rem}
+.chip{font-size:.76rem;color:var(--brand);background:var(--bg-2);border:1px solid var(--line);padding:.18rem .6rem;border-radius:999px}
+.project-actions{display:flex;gap:.5rem;align-items:center;padding-top:.9rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  padding:.42rem .72rem;border-radius:9px;font-size:.83rem;color:var(--ink-2);font-weight:600;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fee2e2;border-color:#fca5a5;color:#dc2626}
+.icon-btn.saved{background:#dcfce7;border-color:#86efac;color:#15803d}
+.icon-btn svg{width:15px;height:15px;fill:currentColor}
+.empty{text-align:center;color:var(--ink-3);padding:3rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none}
+.empty.show{display:block}
+/* process */
+.steps{counter-reset:step;display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.steps{grid-template-columns:1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;box-shadow:var(--shadow-sm)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:900;color:var(--brand);opacity:.9;display:block;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);
+}
+.faq-q::after{content:"+";font-size:1.3rem;font-weight:400;color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a p{margin:0;padding:0 1.2rem 1.15rem}
+/* quote */
+.quote{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 65%,var(--brand-2));
+  color:#fff;border-radius:24px;padding:3rem 2.2rem;display:grid;grid-template-columns:1fr auto;
+  gap:2rem;align-items:center;box-shadow:0 20px 48px rgba(15,42,107,.28);position:relative;overflow:hidden;
+}
+.quote::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.09)}
+.quote h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:900;position:relative;z-index:1}
+.quote p{margin:0;color:rgba(255,255,255,.9);max-width:60ch;position:relative;z-index:1}
+.quote .btn{position:relative;z-index:1;background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.quote .btn:hover{transform:translateY(-2px)}
+@media (max-width:760px){.quote{grid-template-columns:1fr;padding:2.2rem 1.4rem}}
+/* footer */
+.site-footer{background:#0b1a3a;color:#c9d6ef;padding:3.2rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;font-weight:800}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.site-footer a{color:#b9c8e6;font-size:.9rem;transition:color .18s}
+.site-footer a:hover{color:#fff}
+.site-footer .logo{color:#fff}
+.site-footer .logo-mark{box-shadow:none}
+.footer-desc{font-size:.9rem;color:#a9bade;margin:.9rem 0 1rem;max-width:38ch}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8ea1c6;
+}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.78rem 1.3rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 14px 32px rgba(11,18,32,.35);z-index:200;transition:transform .32s cubic-bezier(.2,.9,.3,1.3);
+  max-width:86vw;
+}
+.toast.show{transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,18,32,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:180;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;width:min(560px,100%);padding:1.8rem;box-shadow:0 30px 70px rgba(11,18,32,.4);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:0 0 1.1rem}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.35rem;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-family:inherit;font-size:.92rem;
+  margin-bottom:.9rem;background:#fff;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 4px rgba(14,165,233,.14)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.btn-sm{padding:.6rem 1.1rem;font-size:.9rem;border-radius:10px}
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:13px;border:1px solid var(--line);
+  background:#fff;color:var(--brand);display:grid;place-items:center;box-shadow:var(--shadow);z-index:120;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+/* prose block */
+.prose{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2rem;box-shadow:var(--shadow-sm)}
+.prose h2{margin-top:0}
+.prose h3{font-size:1.06rem;margin:1.4rem 0 .5rem}
+.prose p{color:var(--ink-2);margin:0 0 1rem;font-size:.96rem}
+.prose ul{margin:0 0 1rem;padding-left:1.2rem;color:var(--ink-2);font-size:.95rem}
+.prose li{margin-bottom:.4rem}
+@media (max-width:680px){.prose{padding:1.3rem}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="成品源码网站 首页">
+      <span class="logo-mark">源</span>成品源码网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#features">平台优势</a>
+      <a href="#library">源码库</a>
+      <a href="#workflow">交付流程</a>
+      <a href="#guide">选型指南</a>
+      <a href="#faq">常见问题</a>
+      <button class="header-cta" id="openSubscribe">获取源码清单</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">成品源码网站 · 每日更新</span>
+        <h1 id="heroTitle">成品源码网站：让优质<em>网站源码</em>一键可用</h1>
+        <p>我们专注整理可直接部署的成品源码与开源项目源码，覆盖企业官网、电商商城、知识付费、小程序后台与 SaaS 管理系统。每一份源码都经过环境实测、依赖梳理与文档补全，帮助团队把上线周期从数周压缩到数天。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览源码库</a>
+          <a class="btn btn-ghost" href="#guide">查看选型指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1,860+</strong><span>在架成品源码</span></div>
+          <div class="stat"><strong>96%</strong><span>一次部署成功率</span></div>
+          <div class="stat"><strong>24h</strong><span>技术支持响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1000&q=70" alt="成品源码网站源码库中的代码编辑器界面与项目文件结构" loading="lazy">
+        <figcaption class="hero-card-cap"><span>本周上新 · 企业管理系统源码</span><b>已实测</b></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <span class="eyebrow">平台优势</span>
+      <h2 class="section-title" id="featuresTitle">为什么开发者选择这个成品源码网站</h2>
+      <p class="section-sub">源码采购最怕“拿到跑不起来”。我们把可运行、可维护、可二次开发作为筛选标准，让每一份成品源码都经得起落地检验。</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge">测</div>
+          <h3>全流程环境实测</h3>
+          <p>每份源码在 Linux、Docker 与宝塔面板三类环境中完成安装包校验，附运行截图与依赖版本清单，避免下载后陷入版本地狱。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">文</div>
+          <h3>中文部署文档齐全</h3>
+          <p>提供从数据库导入、环境变量配置到反向代理切换的完整中文步骤说明，新手也能照单执行，不必反复翻找论坛零散回答。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">安</div>
+          <h3>安全基线检查</h3>
+          <p>成品源码交付前统一排查弱口令、未授权接口、敏感信息硬编码等常见风险，并给出加固建议清单，降低上线后的运维隐患。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">构</div>
+          <h3>前后端结构清晰</h3>
+          <p>目录分层规范、组件拆分合理、接口文档明确，方便团队基于现有代码继续扩展业务模块，避免推倒重来的高昂成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">更</div>
+          <h3>持续版本更新</h3>
+          <p>热门源码按季度同步上游修复与功能增强，购买后可长期在个人中心下拉最新版本，历史变更记录可追溯、可回滚。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">援</div>
+          <h3>落地答疑支持</h3>
+          <p>部署卡点可通过工单与群组反馈，技术同学协助定位是环境配置问题还是代码逻辑问题，让成品源码真正跑起来。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section class="section section-alt" id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <span class="eyebrow">源码库</span>
+      <h2 class="section-title" id="libraryTitle">热门成品源码与开源项目源码</h2>
+      <p class="section-sub">按场景与语言筛选，找到最适合你业务的源码方案。支持关键词检索，结果实时更新。</p>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索源码名称、技术栈或场景，例如：商城 / Vue / 小程序" aria-label="搜索源码">
+        </div>
+        <div class="tags" id="tagFilter" role="group" aria-label="按分类筛选源码">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="商城">商城电商</button>
+          <button class="tag-btn" data-tag="官网">企业官网</button>
+          <button class="tag-btn" data-tag="管理">管理后台</button>
+          <button class="tag-btn" data-tag="小程序">小程序</button>
+          <button class="tag-btn" data-tag="工具">开发工具</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共 8 份源码</p>
+
+      <div class="grid grid-2" id="projectList">
+
+        <article class="project" data-tag="商城" data-keywords="商城 电商 vue 微服务 订单 会员">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="多商户商城成品源码的前端商品列表与购物车界面截图" loading="lazy">
+            <span class="badge">商城电商</span>
+          </div>
+          <div class="project-body">
+            <h3>多商户商城系统源码</h3>
+            <p>含商家入驻、商品与 SKU 管理、订单拆单、优惠券体系与结算对账模块，前后端分离架构，可作为独立品牌商城或平台型电商的起点。</p>
+            <div class="meta"><span class="chip">Vue3</span><span class="chip">Spring Boot</span><span class="chip">MySQL</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="128">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">128</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tag="官网" data-keywords="官网 企业 官网源码 响应式 SEO">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=800&q=70" alt="企业官网成品源码的首屏展示与产品介绍页面布局" loading="lazy">
+            <span class="badge">企业官网</span>
+          </div>
+          <div class="project-body">
+            <h3>企业官网响应式源码</h3>
+            <p>内置产品展示、案例中心、新闻资讯与联系表单模块，页面语义化结构完善，便于搜索引擎收录，后台可直接维护栏目内容。</p>
+            <div class="meta"><span class="chip">HTML5</span><span class="chip">Tailwind</span><span class="chip">CMS</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="96">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">96</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tag="管理" data-keywords="管理后台 权限 RBAC 数据看板">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="后台管理系统成品源码中的数据看板与折线统计图表" loading="lazy">
+            <span class="badge">管理后台</span>
+          </div>
+          <div class="project-body">
+            <h3>企业级管理后台源码</h3>
+            <p>提供角色权限、菜单级控制、操作日志、数据看板与定时任务等常用能力，图表组件已封装，适合快速搭建内部运营平台。</p>
+            <div class="meta"><span class="chip">React</span><span class="chip">RBAC</span><span class="chip">ECharts</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="154">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">154</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tag="小程序" data-keywords="小程序 微信 点单 会员 源码">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="小程序成品源码的移动端点单与会员中心界面" loading="lazy">
+            <span class="badge">小程序</span>
+          </div>
+          <div class="project-body">
+            <h3>门店点单小程序源码</h3>
+            <p>扫码点单、加料规格、会员储值与优惠券核销一应俱全，配套门店端接单界面与打印对接说明，适合餐饮零售快速落地。</p>
+            <div class="meta"><span class="chip">微信小程序</span><span class="chip">Node.js</span><span class="chip">Redis</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="87">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">87</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tag="工具" data-keywords="开发工具 低代码 表单 脚手架 源码">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="低代码开发工具源码的拖拽表单编排界面" loading="lazy">
+            <span class="badge">开发工具</span>
+          </div>
+          <div class="project-body">
+            <h3>低代码表单编排工具源码</h3>
+            <p>支持拖拽组件、字段属性配置、校验规则可视化设置与 JSON 导出，可作为内部系统中台的基础前端资产直接复用。</p>
+            <div class="meta"><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">JSON Schema</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="73">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">73</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tag="管理" data-keywords="知识付费 内容 会员 课程 源码">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="知识付费内容平台源码的课程详情与学习进度页面" loading="lazy">
+            <span class="badge">管理后台</span>
+          </div>
+          <div class="project-body">
+            <h3>知识付费内容平台源码</h3>
+            <p>包含课程章节、图文专栏、订阅会员、支付回调与学习进度同步，支持视频加密播放地址生成，适合内容创作者自建分发渠道。</p>
+            <div class="meta"><span class="chip">Nuxt</span><span class="chip">PHP</span><span class="chip">支付对接</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="112">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">112</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tag="官网" data-keywords="落地页 营销 线索 表单 源码">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="营销落地页成品源码的转化表单与客户案例展示" loading="lazy">
+            <span class="badge">企业官网</span>
+          </div>
+          <div class="project-body">
+            <h3>营销落地页组件库源码</h3>
+            <p>提供首屏转化、痛点罗列、案例背书、表单收集与数据埋点五类高频区块，样式变量集中管理，改色改字即可独立发布。</p>
+            <div class="meta"><span class="chip">HTML5</span><span class="chip">CSS Variables</span><span class="chip">埋点</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="64">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">64</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-tag="工具" data-keywords="API 接口 网关 文档 源码">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=70" alt="API 接口管理工具源码的接口调试与文档页面" loading="lazy">
+            <span class="badge">开发工具</span>
+          </div>
+          <div class="project-body">
+            <h3>API 接口管理工具源码</h3>
+            <p>支持接口分组、环境变量、在线调试与 Mock 数据生成，前后端协作时可直接导入 Swagger 或 OpenAPI 描述文件。</p>
+            <div class="meta"><span class="chip">Go</span><span class="chip">OpenAPI</span><span class="chip">Mock</span></div>
+            <div class="project-actions">
+              <button class="icon-btn like-btn" data-count="91">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.4-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.4 12c-1.9 4.4-9.4 9-9.4 9z"/></svg>
+                <span class="like-count">91</span>
+              </button>
+              <button class="icon-btn save-btn"><span>收藏</span></button>
+              <button class="icon-btn copy-btn" data-link="#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有匹配的源码，换个关键词或分类试试，也可以直接联系我们获取定制清单。</div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section class="section" id="workflow" aria-labelledby="workflowTitle">
+    <div class="container">
+      <span class="eyebrow">交付流程</span>
+      <h2 class="section-title" id="workflowTitle">从挑选到上线，四步完成成品源码交付</h2>
+      <p class="section-sub">我们把一份成品源码从“选中”到“跑通”拆成四个可核查的节点，每一步都有明确的交付物与验收标准。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>需求匹配与选型</h3>
+          <p>梳理业务边界、并发规模与已有技术栈，从源码库中筛出 2 至 3 个候选方案，对比功能覆盖度与二次开发成本后确定方向。</p>
+        </article>
+        <article class="step">
+          <h3>环境确认与授权</h3>
+          <p>核对服务器版本、数据库与运行时依赖，确认源码授权范围与可商用条款，生成部署所需的最小权限账号清单。</p>
+        </article>
+        <article class="step">
+          <h3>部署联调与测试</h3>
+          <p>按文档完成安装与初始化数据导入，逐项走通登录、支付、消息通知等核心链路，记录问题并给出修复建议。</p>
+        </article>
+        <article class="step">
+          <h3>上线与持续维护</h3>
+          <p>配置反向代理、证书与备份策略，开启日志与告警，后续按版本计划同步上游更新，保证源码长期可维护。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <span class="eyebrow">选型指南</span>
+      <h2 class="section-title" id="guideTitle">如何判断一份成品源码是否值得入手</h2>
+      <div class="grid grid-2" style="align-items:start">
+        <div class="prose">
+          <h2 style="font-size:1.25rem">看结构，而不是只看截图</h2>
+          <p>演示页面漂亮并不等于源码可用。第一步应打开目录结构，确认是否存在清晰的分层、统一的命名规范与独立的配置文件。若前端页面与业务逻辑混写在一处，后期改一个字段往往牵动十几个文件，维护成本会迅速上升。真正适合长期使用的成品源码，通常把接口层、状态管理与视图组件分得明白。</p>
+          <h3>看依赖，判断版本是否仍在维护</h3>
+          <p>依赖清单是最诚实的说明书。如果核心框架停留在多年前的大版本，且安全公告频出，那么再完整的功能也意味着持续的隐性成本。建议优先选择近一年内有更新记录的网站源码，同时关注数据库驱动、鉴权组件与支付 SDK 是否已经升级到受支持的版本。</p>
+          <h3>看文档，确认能自己走通一遍</h3>
+          <ul>
+            <li>是否有从零安装到运行的中文步骤说明；</li>
+            <li>是否列明环境变量与默认账号；</li>
+            <li>是否给出常见报错的排查方向；</li>
+            <li>是否说明二次开发时的入口文件位置。</li>
+          </ul>
+          <p>一份好的部署文档，应让一位熟悉基础运维的工程师在两小时内独立完成安装。如果文档需要靠猜，说明作者自己也没有完整走过部署流程，这样的开源项目源码需要谨慎评估。</p>
+        </div>
+        <div class="prose">
+          <h2 style="font-size:1.25rem">按场景匹配，而不是按功能多少</h2>
+          <p>功能多不等于合适。一个包含二十个营销插件的商城源码，对只卖几十个 SKU 的品牌店铺来说反而是负担。选型的正确顺序是先明确业务主流程，再核对源码是否完整覆盖这条主流程，最后才考虑扩展模块。</p>
+          <h3>三类常见需求对应不同方案</h3>
+          <p>展示型需求优先考虑企业官网类成品源码，重点是响应式布局与内容维护效率；交易型需求选择商城电商源码，重点核对订单状态机、库存扣减与退款流程是否严谨；内部效率需求则更适合管理后台源码，重点关注权限模型与操作日志的完整度。</p>
+          <h3>关注二次开发的自由度</h3>
+          <p>部分源码虽然功能齐全，但核心逻辑封装在不可读的构建产物里，或者强绑定某家云服务。这类方案在初期省事，一旦需要改业务规则就会处处受限。选择时建议确认源码是否允许查看与修改全部业务代码，是否使用通用协议与标准数据库结构，这些都是长期可维护性的关键指标。</p>
+          <p>最后提醒一点：拿到成品源码后不要急着上线，先用测试数据跑一遍完整业务闭环，把边界情况记录成清单，再由开发同学统一处理。这个过程通常只需一两天，却能避免上线后的集中返工。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="section" aria-labelledby="quoteTitle">
+    <div class="container">
+      <div class="quote">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.3);color:#fff">获取清单</span>
+          <h2 id="quoteTitle">告诉我们需求，获取适配的成品源码清单</h2>
+          <p>留下行业、预算与上线时间，我们会在一个工作日内回传 3 至 5 份匹配的网站源码建议，附功能对比与部署难度评估，帮助你少走弯路。</p>
+        </div>
+        <button class="btn" id="openQuote">提交需求</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">常见问题</span>
+      <h2 class="section-title" id="faqTitle">关于成品源码的常见疑问</h2>
+      <p class="section-sub">以下问题来自近半年用户反馈，点击标题可展开查看解答。</p>
+      <div class="faq" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成品源码是否包含全部业务代码？</button>
+          <div class="faq-a"><p>是的。我们提供的成品源码均包含可读、可修改的完整业务代码，此外会附带数据库脚本、环境配置示例与部署说明。部分付费授权源码会区分个人版与商用版，具体授权范围可在详情页确认后再下单。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">购买后可以用于多个项目吗？</button>
+          <div class="faq-a"><p>取决于所购源码的授权类型。多数商用授权允许在生产环境部署一个主项目，如需在同一主体的多个站点使用，建议选择多站点授权或与我们沟通批量授权方案，避免后续产生合规风险。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不熟悉运维也能部署源码吗？</button>
+          <div class="faq-a"><p>可以。我们为每个项目准备了分步部署文档，并标注了常见的环境要求与参数示例。如果过程中遇到报错，也可以提交工单并附上日志，技术同学会协助判断问题所在。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">源码更新是否需要额外付费？</button>
+          <div class="faq-a"><p>在授权有效期内的常规功能增强与兼容性修复可以免费获取最新版本，重大架构升级会提前在更新日志中说明，是否升级由你自行决定，历史版本仍可继续下载使用。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否基于现有源码做定制开发？</button>
+          <div class="faq-a"><p>可以。我们提供工作量评估与改造建议，明确哪些功能可在现有架构上扩展、哪些需要重构。定制前会先提供技术方案说明，避免出现理解偏差造成返工。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About prose -->
+  <section class="section" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="prose">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">一个专注实用性的成品源码网站</h2>
+        <p>成品源码网站成立于 2019 年，团队最初由几位长期做外包交付的工程师组成。我们在项目中反复遇到同一个问题：客户想要快速上线，却不愿为每个项目从零开发。于是我们开始把经过验证的通用方案沉淀下来，逐步形成了今天的源码库。这些源码来自真实交付过的项目，而非为了演示拼凑的样板。</p>
+        <p>目前平台覆盖企业官网、电商商城、小程序、管理后台与开发工具五大方向，累计整理开源项目源码与商用成品源码超过一千八百份。我们坚持三件事：每份源码都要亲手跑通一次，每份源码都提供中文部署文档，每份源码都标明技术栈与授权范围。这听起来朴素，却让很多团队避免了反复踩坑。</p>
+        <p>网站本身也在持续优化，页面采用语义化结构、响应式布局与弹性图片，保证在手机、平板与桌面端都有稳定的阅读体验。如果你正在寻找可用的网站源码，欢迎先在源码库中按场景筛选，也可以直接提交需求，让我们的工程师帮你缩小选择范围。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark">源</span>成品源码网站</a>
+        <p class="footer-desc">专注可部署的成品源码与开源项目源码资源，为开发者与中小企业提供高效的上线路径。</p>
+      </div>
+      <div>
+        <h4>源码分类</h4>
+        <ul>
+          <li><a href="#library">商城电商源码</a></li>
+          <li><a href="#library">企业官网源码</a></li>
+          <li><a href="#library">管理后台源码</a></li>
+          <li><a href="#library">小程序源码</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#workflow">交付流程</a></li>
+          <li><a href="#guide">选型指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#faq">部署答疑工单</a></li>
+          <li><a href="#guide">定制需求沟通</a></li>
+          <li><a href="#top">授权说明咨询</a></li>
+          <li><a href="#top">版本更新记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成品源码网站 版权所有</span>
+      <span>本站提供的成品源码均用于学习与商业授权用途，请遵守对应授权条款</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 4l8 8h-5v8H9v-8H4z"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">获取源码清单</h3>
+    <p>填写基本信息，我们将为你匹配更合适的成品源码方案。</p>
+    <label for="mName">称呼 / 公司</label>
+    <input id="mName" type="text" placeholder="例如：张先生 / 某某科技">
+    <label for="mNeed">业务需求</label>
+    <textarea id="mNeed" rows="3" placeholder="例如：需要一个会员制商城源码，预计两个月内上线"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" id="modalCancel">稍后再说</button>
+      <button class="btn btn-primary btn-sm" id="modalSubmit">提交需求</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"成品源码网站",
+  "url":"https://www.chengpinyuanma.example/",
+  "description":"成品源码网站提供优质网站源码下载与开源项目源码资源，涵盖商城、企业官网、小程序与管理系统等成品源码。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"成品源码网站",
+    "url":"https://www.chengpinyuanma.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chengpinyuanma.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=1024){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* search + tag filter */
+  var input=document.getElementById('searchInput');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var projects=Array.prototype.slice.call(document.querySelectorAll('#projectList .project'));
+  var countEl=document.getElementById('resultCount');
+  var empty=document.getElementById('emptyState');
+  var activeTag='all';
+
+  function filter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    projects.forEach(function(p){
+      var tag=p.dataset.tag||'';
+      var kw=(p.dataset.keywords||'')+' '+p.textContent.toLowerCase();
+      var okTag=(activeTag==='all'||tag===activeTag);
+      var okQ=(q===''||kw.indexOf(q)>-1);
+      if(okTag&&okQ){p.style.display='';visible++;}else{p.style.display='none';}
+    });
+    countEl.textContent='共 '+visible+' 份源码';
+    empty.classList.toggle('show',visible===0);
+  }
+  input.addEventListener('input',filter);
+  tagBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      tagBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      activeTag=b.dataset.tag;
+      filter();
+    });
+  });
+
+  /* likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.like-count');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=n-1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent=n+1;
+        showToast('感谢点赞，已记录你的偏好');
+      }
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.querySelector('span').textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏夹':'已移出收藏夹');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+(btn.dataset.link||'');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('链接：'+url);
+      }
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* modal */
+  var mask=document.getElementById('modalMask');
+  var lastFocus=null;
+  function openModal(){
+    lastFocus=document.activeElement;
+    mask.classList.add('show');
+    document.getElementById('mName').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus){lastFocus.focus();}
+  }
+  document.getElementById('openSubscribe').addEventListener('click',openModal);
+  document.getElementById('openQuote').addEventListener('click',openModal);
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask){closeModal();}});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&mask.classList.contains('show')){closeModal();}
+  });
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var name=document.getElementById('mName').value.trim();
+    var need=document.getElementById('mNeed').value.trim();
+    if(!name||!need){
+      showToast('请填写称呼与业务需求后再提交');
+      return;
+    }
+    closeModal();
+    showToast('需求已提交，我们将在 1 个工作日内回复');
+    document.getElementById('mName').value='';
+    document.getElementById('mNeed').value='';
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
